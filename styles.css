@@ -1,0 +1,59 @@
+﻿:root {
+  color-scheme: light;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #fbf8f5;
+  color: #271f20;
+}
+
+body {
+  margin: 0;
+}
+
+.welcome {
+  width: min(910px, calc(100% - 32px));
+  margin-inline: auto;
+  padding-block: clamp(24px, 7svh, 72px) 48px;
+  container-type: inline-size;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+
+.welcome p {
+  max-width: 66ch;
+  margin: clamp(16px, calc(8svh - 35px), 44px) auto;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  line-height: 1.5;
+}
+
+h1 + p {
+  margin-top: clamp(14px, 2.2svh, 24px);
+}
+
+.screenshot {
+  display: block;
+  max-height: min(51cqw, 51svh);
+  overflow: hidden;
+}
+
+.screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.screenshot:focus-visible {
+  outline: 3px solid #bd2928;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .screenshot {
+    max-height: 38svh;
+  }
+}
