@@ -39,6 +39,7 @@ h1 + p {
   display: block;
   max-height: min(51cqw, 51svh);
   overflow: hidden;
+  box-shadow: 0 3px 12px rgb(39 31 32 / 12%);
 }
 
 .screenshot img {
